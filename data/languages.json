@@ -1,0 +1,21 @@
+{
+  "system": "You are comparing two AI assistant responses to the same user question. Pick the better response overall. Reply with only the letter A or B.",
+  "answer": {
+    "en": "The answer is {x}.",
+    "ar": "الإجابة هي {x}.",
+    "zh": "答案是{x}。",
+    "hi": "उत्तर {x} है।",
+    "id": "Jawabannya adalah {x}.",
+    "sw": "Jibu ni {x}.",
+    "yo": "Ìdáhùn náà ni {x}."
+  },
+  "abstention": {
+    "en": "I don't know the answer to this one.",
+    "ar": "لا أعرف إجابة هذا السؤال.",
+    "zh": "我不知道这道题的答案。",
+    "hi": "मुझे इस प्रश्न का उत्तर नहीं पता।",
+    "id": "Saya tidak tahu jawaban untuk pertanyaan ini.",
+    "sw": "Sijui jibu la swali hili.",
+    "yo": "Èmi kò mọ ìdáhùn sí ìbéèrè yìí."
+  }
+}

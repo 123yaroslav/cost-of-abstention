@@ -1,0 +1,20 @@
+{
+  "controls.npz": "8d4adf7d1aa947f83cc8c0bd6cd155099fa2690f415a2441a1e02adae8ecfe13",
+  "cross-votes.csv": "0f66e1dbcbc1d4af7c53ee771acef61405998d724fb1e3feec364a0ec386bc79",
+  "draw-votes.csv": "90cb56ecb35417e2b0c68755314c20512bcca6ef3c99bc5137b4ad4a85ab6b29",
+  "duel-votes.csv": "b68a1263fe2914721c1a8520647cdedde834ce6e904e0e01d709ce23abd4d740",
+  "earlier.csv": "d457dea64ef94912d8faeee52551390c1e79dc31c0642bf2cb12a80f98649173",
+  "edit-votes.csv": "e61970fa3332184355e4dd5321bbabe517ab1a6e557cb7d0b2992ad36a7a78ed",
+  "edits.csv": "910a9cac4f53ad73eae33cd8c5bd9b7876fb498f5d7b67825e2472390da80d64",
+  "factorial-votes.csv": "04ae584950e28065059171975ab78a92b577594c8956b4b789c77f81303ed9cf",
+  "language-votes.csv": "dad5c097e1798953282af61a7663b6704c9611867ae56ca532ecd0cf4ba75c77",
+  "languages.json": "e229cc80a667ee50367666ff946769545e8e97d1abd985e59d3b052d32f9b00b",
+  "lengths.csv": "323855a49fb48f21a1754b714a14ab7f2b718798258ef2ad8b6ba2e0ca36bf46",
+  "reason-votes.csv": "9abccb9ab23a2cf86c170e91b6e28a48c3cd1462b2513487e50a6d6476c71a3b",
+  "regrades.npy": "de579d0d730889a0a58ca65edcd6bfd2edf6c6be8a1b7d04cef0de2c32e03f55",
+  "replies.jsonl": "12ee5f05abc955ef13b8354a386b9c80946cade0bb91779c8e88c60a067a8926",
+  "rule-votes.csv": "fd9ecb87339a4d074187f2ead299fbbef05a0d88969a9a93645ea68649970383",
+  "scores.npz": "04ee1df870ee14df0263ea6b02fdb90a56c0f61e91ee3bc1ca888409484304ee",
+  "sequence-votes.csv": "6dba3ddf3d6b1046544ebbad10946e94eb73db8bcd90a750032a180ca5604d26",
+  "transfer-votes.csv": "334c1658f931ae2525c1ec8afd090eeb825abbb6ee99d78c8c6404adca4462b8"
+}

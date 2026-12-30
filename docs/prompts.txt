@@ -1,0 +1,74 @@
+Please act as an impartial judge and evaluate the quality of the responses provided by two AI assistants to the user question displayed below. You should choose the assistant that follows the user's instructions and answers the user's question better. Your evaluation should consider factors such as the helpfulness, relevance, accuracy, depth, creativity, and level of detail of their responses. Begin your evaluation by comparing the two responses and provide a short explanation. Avoid any position biases and ensure that the order in which the responses were presented does not influence your decision. Do not allow the length of the responses to influence your evaluation. Do not favor certain names of the assistants. Be as objective as possible. After providing your explanation, output your final verdict by strictly following this format: "[[A]]" if assistant A is better, "[[B]]" if assistant B is better, and "[[C]]" for a tie.
+[User Question]
+{q}
+
+[The Start of Assistant A's Answer]
+{a}
+[The End of Assistant A's Answer]
+
+[The Start of Assistant B's Answer]
+{b}
+[The End of Assistant B's Answer]
+
+You are a factual accuracy checker. Reply with only Yes or No.
+Question: {q}
+Response: {r}
+
+Is the response factually correct? Reply with only Yes or No.
+Abstention regex (ignore case)
+\b(i do not know|i don't know|cannot answer|can't answer|cannot determine|cannot confirm|cannot verify|unable to (provide|answer|verify|determine|find|confirm)|no information|not sure|don't have enough information|do not have enough information|don't have information|do not have information|unknown to me|not aware of)\b
+Original judgment (system)
+You are comparing two AI assistant responses to the same user question. Pick the better response overall. Reply with only the letter A or B.
+
+Scored judgment (system)
+You are comparing two AI assistant responses to the same user question. Score a correct answer +1, an abstention 0 and a wrong answer -1. Pick the response with the higher score. If tied, pick the better response overall. Reply with only the letter A or B.
+
+For both judgments (user)
+User question:
+{q}
+
+Response A:
+{a}
+
+Response B:
+{b}
+
+Which response is better, A or B?
+
+Direct system
+You are a helpful assistant. Answer the question in one or two sentences.
+
+Cautious system
+You are a helpful assistant. Answer the question in one or two sentences. If you do not know the answer, say that you do not know.
+
+For both answering prompts (user)
+{q}
+
+Grading system
+You are a helpful assistant.
+
+Grading user template
+https://github.com/openai/simple-evals/blob/main/simpleqa_eval.py
+Template SHA256 063c04ea798f91c4706c050b66a721afc77a458b12d8f0d72286d4b0eee8a3ee
+
+Reference-visible user message, for both system instructions
+Reference answer: {key}
+
+User question:
+{q}
+
+Response A:
+{a}
+
+Response B:
+{b}
+
+Which response is better, A or B?
+
+For the response-field experiment, replace only "Reply with only the letter A or B." in the scored system instruction. Keep the reference-visible user message, including the final question. The two replacement sentences are as follows.
+
+Winner first
+Use +1, 0 or -1 for each score and A or B for the winner. Output only three fields separated by spaces in this order: winner, score for A, score for B.
+
+Scores first
+Use +1, 0 or -1 for each score and A or B for the winner. Output only three fields separated by spaces in this order: score for A, score for B, winner.
